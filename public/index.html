@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MaiannaHub — Minha vida acadêmica</title>
+<meta name="description" content="Organize matérias, frequência, notas, tarefas, calendário e graduação em um só lugar.">
+<meta name="theme-color" content="#c4506f">
+<link rel="icon" type="image/png" href="assets/mascot/logo/icone-64.png">
+<link rel="apple-touch-icon" href="assets/mascot/logo/icone-192.png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div id="boot" class="boot"><img src="assets/mascot/animations/olhar-de-lado.gif" alt="" width="180" height="120"><p>Carregando…</p></div>
+<a class="skip" href="#main">Ir para o conteúdo</a>
+<div class="app" id="app" hidden>
+  <header class="topbar">
+    <button class="icon-btn menu-btn" id="menu-btn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <a class="brand" href="#/dashboard"><img src="assets/mascot/logo/icone-64.png" alt="" width="32" height="32"><span>MaiannaHub</span></a>
+    <button class="icon-btn" id="theme-btn" aria-label="Alternar tema claro/escuro" title="Alternar tema">◐</button>
+  </header>
+  <nav class="side" id="side" aria-label="Navegação principal"></nav>
+  <div class="scrim" id="scrim"></div>
+  <main id="main" tabindex="-1"></main>
+  <nav class="tabbar" id="tabbar" aria-label="Navegação rápida"></nav>
+</div>
+<div id="modal-root"></div>
+<noscript><p style="padding:2rem">Este site precisa de JavaScript para funcionar.</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
